@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CS-01",
+    "nombre": "El catálogo carga y muestra productos en menos de 3 s (RNF-01)",
+    "resultado": "Aprobado",
+    "nota": "16 productos visibles en 338 ms",
+    "ms": 697
+  },
+  {
+    "id": "CS-02",
+    "nombre": "Buscar «leche» filtra el catálogo",
+    "resultado": "Aprobado",
+    "nota": "Un resultado: Leche entera 1 L",
+    "ms": 503
+  },
+  {
+    "id": "CS-03",
+    "nombre": "Un producto agotado no se puede agregar",
+    "resultado": "Aprobado",
+    "nota": "Botón «Sin existencias» deshabilitado",
+    "ms": 10
+  },
+  {
+    "id": "CS-04",
+    "nombre": "Agregar productos y ver el total en el carrito",
+    "resultado": "Aprobado",
+    "nota": "2 × Arroz + 1 × Leche = $93.50",
+    "ms": 386
+  },
+  {
+    "id": "CS-05",
+    "nombre": "Comprar: registro, dirección, franja y confirmación con reserva",
+    "resultado": "Aprobado",
+    "nota": "Pedido #1 en «Pendiente de pago»; arroz: 2 reservadas, 40 físicas",
+    "ms": 849
+  },
+  {
+    "id": "CS-06",
+    "nombre": "Dirección fuera de cobertura muestra un aviso y no crea pedido",
+    "resultado": "Aprobado",
+    "nota": "Mensaje: «Por ahora no entregamos en ese código postal.»",
+    "ms": 477
+  },
+  {
+    "id": "CS-07",
+    "nombre": "Si otro cliente aparta el último artículo, se avisa al confirmar",
+    "resultado": "Aprobado",
+    "nota": "Mensaje: «Mientras comprabas se agotó: Café soluble 120 g. Revisa tu carrito.»",
+    "ms": 1297
+  },
+  {
+    "id": "CS-08",
+    "nombre": "Vista móvil (390 × 844) sin desplazamiento horizontal (RNF-05)",
+    "resultado": "Aprobado",
+    "nota": "Sin desbordamiento horizontal",
+    "ms": 736
+  }
+]

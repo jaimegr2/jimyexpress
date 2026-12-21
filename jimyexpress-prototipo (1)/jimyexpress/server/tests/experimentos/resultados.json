@@ -1,0 +1,72 @@
+[
+  {
+    "corrida": 1,
+    "estrategia": "Leer y luego escribir",
+    "compras_aceptadas": 20,
+    "reservadas_en_bd": 1,
+    "existencias": 3
+  },
+  {
+    "corrida": 1,
+    "estrategia": "UPDATE condicional (atómica)",
+    "compras_aceptadas": 3,
+    "reservadas_en_bd": 3,
+    "existencias": 3
+  },
+  {
+    "corrida": 2,
+    "estrategia": "Leer y luego escribir",
+    "compras_aceptadas": 20,
+    "reservadas_en_bd": 1,
+    "existencias": 3
+  },
+  {
+    "corrida": 2,
+    "estrategia": "UPDATE condicional (atómica)",
+    "compras_aceptadas": 3,
+    "reservadas_en_bd": 3,
+    "existencias": 3
+  },
+  {
+    "corrida": 3,
+    "estrategia": "Leer y luego escribir",
+    "compras_aceptadas": 20,
+    "reservadas_en_bd": 1,
+    "existencias": 3
+  },
+  {
+    "corrida": 3,
+    "estrategia": "UPDATE condicional (atómica)",
+    "compras_aceptadas": 3,
+    "reservadas_en_bd": 3,
+    "existencias": 3
+  },
+  {
+    "corrida": 4,
+    "estrategia": "Leer y luego escribir",
+    "compras_aceptadas": 20,
+    "reservadas_en_bd": 1,
+    "existencias": 3
+  },
+  {
+    "corrida": 4,
+    "estrategia": "UPDATE condicional (atómica)",
+    "compras_aceptadas": 3,
+    "reservadas_en_bd": 3,
+    "existencias": 3
+  },
+  {
+    "corrida": 5,
+    "estrategia": "Leer y luego escribir",
+    "compras_aceptadas": 20,
+    "reservadas_en_bd": 1,
+    "existencias": 3
+  },
+  {
+    "corrida": 5,
+    "estrategia": "UPDATE condicional (atómica)",
+    "compras_aceptadas": 3,
+    "reservadas_en_bd": 3,
+    "existencias": 3
+  }
+]

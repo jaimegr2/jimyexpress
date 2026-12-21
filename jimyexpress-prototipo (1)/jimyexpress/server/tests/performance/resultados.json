@@ -1,0 +1,38 @@
+[
+  {
+    "escenario": "Catálogo completo",
+    "conexiones": 200,
+    "solicitudes": 64787,
+    "por_segundo": 3240,
+    "p50_ms": 58,
+    "p90_ms": 76,
+    "p99_ms": 101,
+    "max_ms": 1454,
+    "errores": 0,
+    "timeouts": 0
+  },
+  {
+    "escenario": "Búsqueda por nombre",
+    "conexiones": 200,
+    "solicitudes": 91784,
+    "por_segundo": 4590,
+    "p50_ms": 40,
+    "p90_ms": 56,
+    "p99_ms": 79,
+    "max_ms": 1001,
+    "errores": 0,
+    "timeouts": 0
+  },
+  {
+    "escenario": "Filtro por categoría",
+    "conexiones": 200,
+    "solicitudes": 93757,
+    "por_segundo": 4688,
+    "p50_ms": 38,
+    "p90_ms": 60,
+    "p99_ms": 81,
+    "max_ms": 794,
+    "errores": 0,
+    "timeouts": 0
+  }
+]

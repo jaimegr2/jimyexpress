@@ -1,0 +1,42 @@
+{
+  "name": "jimyexpress-server",
+  "version": "1.0.0",
+  "description": "API de JimyExpress: catálogo, carrito y pedidos con reserva de existencias",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "db:init": "node scripts/initDb.js",
+    "test": "jest --runInBand",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest --runInBand tests/integration",
+    "test:coverage": "jest --runInBand --coverage",
+    "perf": "node tests/performance/carga.js",
+    "lint": "eslint src tests",
+    "test:sistema": "NODE_ENV=test node tests/sistema/flujoCompra.js",
+    "experimento": "NODE_ENV=test node tests/experimentos/condicionCarrera.js"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "/tests/"
+    ]
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "autocannon": "^9.0.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
+    "puppeteer-core": "^26.3.0",
+    "supertest": "^7.3.2"
+  }
+}
